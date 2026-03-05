@@ -1,0 +1,25 @@
+# data/results
+data/raw/*
+data/processed/*
+data/reference/*
+results/*
+
+# keep dirs
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/reference/.gitkeep
+!results/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# R
+.Rhistory
+.RData
+
+# OS
+.DS_Store
+Thumbs.db

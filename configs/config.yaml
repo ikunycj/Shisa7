@@ -1,0 +1,21 @@
+inputs:
+  counts_tsv: data/raw/counts.tsv
+  meta_tsv: data/raw/meta.tsv
+
+columns:
+  sample_id: sample_id
+  label: label   # heroin / control
+
+analysis:
+  seed: 42
+  test_size: 0.2
+  cv_folds: 5
+  top_k_list: [10, 11, 39]
+  label_positive: heroin
+
+enrichment:
+  p_adjust_cutoff: 0.05
+  top_n_terms: 20
+
+ppi:
+  string_score_threshold: 400

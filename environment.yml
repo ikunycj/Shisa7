@@ -1,0 +1,21 @@
+name: shisa7-repro
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scikit-learn
+  - shap
+  - xgboost
+  - matplotlib
+  - pyyaml
+  - r-base=4.3
+  - r-optparse
+  - r-tidyverse
+  - bioconductor-deseq2
+  - bioconductor-clusterprofiler
+  - bioconductor-org.hs.eg.db
+  - bioconductor-stringdb
